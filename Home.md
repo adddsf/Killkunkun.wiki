@@ -10,6 +10,7 @@
 
 
 繁体中文(Chinese Traditional):
+
 先聲明：此"Killkunkun"為kifuan的"[KillKennnedy_](https://github.com/kifuan/KillKennedy)"的分叉進行開發。
 
 玩法：跟下落式音遊壹樣，cxk落到判定線或判定線下面時點擊即可完成刺殺，若cxk掉出屏幕外，即算為逃脫.快去遊玩吧！
