@@ -6,7 +6,7 @@
 
 **注：cxk共有5次可逃脱机会**
 
-
+------------------------
 
 
 繁体中文(Chinese Traditional):
@@ -16,7 +16,7 @@
 
 **註：cxk共有5次可逃脫機會**
 
-
+------------------------
 
 English(英语):
 Warning: This "Killkunkun"was developmented and forked from kifuan's "[KillKennnedy_](https://github.com/kifuan/KillKennedy)"
