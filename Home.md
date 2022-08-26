@@ -19,10 +19,11 @@
 
 ------------------------
 
-English(英语):
+English:
+
 Warning: This "Killkunkun"was developmented and forked from kifuan's "[KillKennnedy_](https://github.com/kifuan/KillKennedy)"
 
-How to play: It is the same as the downing music games.When cxk fall on the line or below the line, you can click it and kill it.If the cxk fall out of the screen, it will escape. Enjoy you game!
+How to play: It is the same as the falling music games.When cxk fall on the line or below the line, you can click it and kill it.If the cxk fall out of the screen, it will escape. Enjoy you game!
 
 **Note: cxk has 5 times to escape.**
  
